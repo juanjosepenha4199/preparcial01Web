@@ -1,0 +1,8 @@
+{
+  "welcome": "Bienvenido",
+  "profile": "Perfil",
+  "home": "Inicio",
+  "description": "Aplicación con internacionalización en Next.js.",
+  "changeLanguage": "Cambiar idioma",
+  "currentLanguage": "Idioma actual"
+}
