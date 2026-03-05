@@ -10,19 +10,15 @@ export default function CharacterCard({
   character: HPCharacter;
   lang: string;
 }) {
-  const bgClass = getHouseBgClass(character.house);
-  const href = `/${lang}/character/${character.id}`;
-  const isLightBg = character.house === "Hufflepuff";
-  const nameClass = isLightBg
-    ? "p-3 text-gray-900 text-center font-medium"
-    : "p-3 text-white text-center font-medium";
+  const bg = getHouseBgClass(character.house);
+  const isClaro = character.house === "Hufflepuff";
 
   return (
-    <Link href={href} className="block">
+    <Link href={`/${lang}/character/${character.id}`} className="block">
       <article
-        className={`${bgClass} rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow min-h-[200px] flex flex-col`}
+        className={`${bg} rounded-md overflow-hidden shadow hover:shadow-md min-h-[180px] flex flex-col`}
       >
-        <div className="relative w-full aspect-[3/4] bg-black/20">
+        <div className="relative w-full aspect-[3/4] bg-black/10">
           {character.image ? (
             <Image
               src={character.image}
@@ -34,14 +30,20 @@ export default function CharacterCard({
           ) : (
             <div
               className={`w-full h-full flex items-center justify-center text-sm ${
-                isLightBg ? "text-gray-800" : "text-white/80"
+                isClaro ? "text-gray-800" : "text-white/90"
               }`}
             >
               {character.name}
             </div>
           )}
         </div>
-        <div className={nameClass}>{character.name}</div>
+        <div
+          className={`py-2 px-2 text-center text-sm font-medium ${
+            isClaro ? "text-gray-900" : "text-white"
+          }`}
+        >
+          {character.name}
+        </div>
       </article>
     </Link>
   );

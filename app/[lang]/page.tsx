@@ -12,8 +12,8 @@ export async function generateMetadata({
   const { lang } = await params;
   const desc =
     lang === "en"
-      ? "Explore the magical world of Harry Potter, from heroes to voldemort: character list with house, species and details."
-      : "Explora el universo de Harry Potter, desde héroes hasta voldemort: listado de personajes con casa, especie y datos.";
+      ? "Harry Potter characters list with house and species."
+      : "Listado de personajes de Harry Potter con casa y especie.";
   return { title: "Listado de personajes - HarryPotterApp", description: desc };
 }
 
@@ -31,21 +31,24 @@ export default async function Page({
   ]);
 
   return (
-    <div className="p-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-        <h1 className="text-2xl font-bold text-gray-900">
+    <div className="px-4 py-5 max-w-5xl mx-auto">
+      <div className="flex items-center justify-between gap-3 mb-5 flex-wrap">
+        <h1 className="text-xl font-semibold text-gray-800">
           {t.characterListTitle}
         </h1>
-        <nav className="flex items-center gap-4 text-sm">
-          <span className="text-gray-600">{t.currentLanguage}:</span>
+        <div className="flex items-center gap-2 text-sm">
+          <span className="text-gray-500">{t.currentLanguage}</span>
           <span>{lang}</span>
-          <Link href={lang === "es" ? "/en" : "/es"} className="text-blue-600 hover:underline">
+          <Link
+            href={lang === "es" ? "/en" : "/es"}
+            className="text-blue-700 hover:underline"
+          >
             {t.changeLanguage}
           </Link>
-        </nav>
+        </div>
       </div>
       {characters.length === 0 ? (
-        <p className="text-gray-600">{t.error}</p>
+        <p className="text-gray-500">{t.error}</p>
       ) : (
         <CharacterList characters={characters} lang={lang} />
       )}

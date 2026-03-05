@@ -1,16 +1,15 @@
 {
   "changeLanguage": "Change language",
-  "currentLanguage": "Current language",
-  "characterListTitle": "Character list",
-  "error": "Error loading characters",
+  "currentLanguage": "Language",
+  "characterListTitle": "Characters",
+  "error": "Could not load characters",
   "gender": "Gender",
   "house": "House",
-  "actor": "Actor/Actress",
   "species": "Species",
   "ancestry": "Ancestry",
-  "wandInfo": "Wand information",
+  "wandInfo": "Wand",
   "wandWood": "Wood",
   "wandCore": "Core",
   "wandLength": "Length (cm)",
-  "backToHome": "Back to list"
+  "backToHome": "Back"
 }

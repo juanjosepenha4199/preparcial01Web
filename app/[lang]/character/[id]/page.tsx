@@ -37,12 +37,15 @@ export default async function CharacterPage({
   if (!character) notFound();
 
   return (
-    <div className="p-6">
-      <nav className="mb-6">
-        <Link href={`/${lang}`} className="text-blue-600 hover:underline">
-          {t.backToHome}
+    <div className="px-4 py-5">
+      <p className="mb-6">
+        <Link
+          href={`/${lang}`}
+          className="text-blue-700 hover:underline text-sm"
+        >
+          ← {t.backToHome}
         </Link>
-      </nav>
+      </p>
       <CharacterDetail character={character} t={t} />
     </div>
   );

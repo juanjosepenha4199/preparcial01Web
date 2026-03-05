@@ -39,7 +39,11 @@ export async function fetchCharacterById(
     next: { revalidate: 60 },
   });
   if (!res.ok) return null;
-  return res.json();
+  const data = await res.json();
+  if (Array.isArray(data) && data.length > 0) return data[0] as HPCharacter;
+  if (data && typeof data === "object" && !Array.isArray(data))
+    return data as HPCharacter;
+  return null;
 }
 
 const BgColorHouses: Record<string, string> = {

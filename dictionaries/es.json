@@ -1,16 +1,15 @@
 {
   "changeLanguage": "Cambiar idioma",
-  "currentLanguage": "Idioma actual",
-  "characterListTitle": "Listado de personajes",
-  "error": "Error al cargar los personajes",
+  "currentLanguage": "Idioma",
+  "characterListTitle": "Personajes",
+  "error": "No se pudieron cargar los personajes",
   "gender": "Género",
   "house": "Casa",
-  "actor": "Actor/Actriz",
   "species": "Especie",
   "ancestry": "Ascendencia",
-  "wandInfo": "Información de la varita",
+  "wandInfo": "Varita",
   "wandWood": "Madera",
   "wandCore": "Núcleo",
   "wandLength": "Longitud (cm)",
-  "backToHome": "Volver al listado"
+  "backToHome": "Volver"
 }
