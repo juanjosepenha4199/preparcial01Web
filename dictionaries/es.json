@@ -1,0 +1,15 @@
+{
+  "changeLanguage": "Cambiar idioma",
+  "currentLanguage": "Idioma",
+  "characterListTitle": "Personajes",
+  "error": "No se pudieron cargar los personajes",
+  "gender": "Género",
+  "house": "Casa",
+  "species": "Especie",
+  "ancestry": "Ascendencia",
+  "wandInfo": "Varita",
+  "wandWood": "Madera",
+  "wandCore": "Núcleo",
+  "wandLength": "Longitud (cm)",
+  "backToHome": "Volver"
+}

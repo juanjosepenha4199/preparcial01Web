@@ -1,0 +1,15 @@
+{
+  "changeLanguage": "Change language",
+  "currentLanguage": "Language",
+  "characterListTitle": "Characters",
+  "error": "Could not load characters",
+  "gender": "Gender",
+  "house": "House",
+  "species": "Species",
+  "ancestry": "Ancestry",
+  "wandInfo": "Wand",
+  "wandWood": "Wood",
+  "wandCore": "Core",
+  "wandLength": "Length (cm)",
+  "backToHome": "Back"
+}
