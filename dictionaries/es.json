@@ -1,8 +1,16 @@
 {
-  "welcome": "Bienvenido",
-  "profile": "Perfil",
-  "home": "Inicio",
-  "description": "Aplicación con internacionalización en Next.js.",
   "changeLanguage": "Cambiar idioma",
-  "currentLanguage": "Idioma actual"
+  "currentLanguage": "Idioma actual",
+  "characterListTitle": "Listado de personajes",
+  "error": "Error al cargar los personajes",
+  "gender": "Género",
+  "house": "Casa",
+  "actor": "Actor/Actriz",
+  "species": "Especie",
+  "ancestry": "Ascendencia",
+  "wandInfo": "Información de la varita",
+  "wandWood": "Madera",
+  "wandCore": "Núcleo",
+  "wandLength": "Longitud (cm)",
+  "backToHome": "Volver al listado"
 }

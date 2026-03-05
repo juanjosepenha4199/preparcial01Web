@@ -1,8 +1,16 @@
 {
-  "welcome": "Welcome",
-  "profile": "Profile",
-  "home": "Home",
-  "description": "Application with internationalization in Next.js.",
   "changeLanguage": "Change language",
-  "currentLanguage": "Current language"
+  "currentLanguage": "Current language",
+  "characterListTitle": "Character list",
+  "error": "Error loading characters",
+  "gender": "Gender",
+  "house": "House",
+  "actor": "Actor/Actress",
+  "species": "Species",
+  "ancestry": "Ancestry",
+  "wandInfo": "Wand information",
+  "wandWood": "Wood",
+  "wandCore": "Core",
+  "wandLength": "Length (cm)",
+  "backToHome": "Back to list"
 }
